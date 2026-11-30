@@ -1,0 +1,14 @@
+ACME TECH SOLUTIONS — 2026 COMMERCIAL & OPERATIONS POLICY
+
+1. DISCOUNT APPROVAL POLICY
+- Standard sales reps can approve discounts up to 15% without manager sign-off.
+- Any discount strictly above 15% (such as 20% or 25%) requires Regional Director approval before invoice generation.
+- Enterprise deals exceeding INR 3,00,000 net revenue qualify for a complimentary 60-day onboarding SLA.
+
+2. REFUND & CANCELLATION RULES
+- Cloud Software subscriptions are eligible for a full refund within 14 calendar days of activation if usage is under 10%.
+- Custom AI Analytics and Data Pipeline deployments are non-refundable once architecture sign-off is completed.
+
+3. REGIONAL OPERATIONS SLA
+- South Region (Chennai & Bengaluru hubs) maintains a 4-hour critical support SLA.
+- North, East, and West regions operate under an 8-hour standard enterprise support SLA.

@@ -1,0 +1,9 @@
+order_id,date,region,category,units,unit_price,discount_pct,net_revenue
+ORD-101,2026-08-05,South,Cloud Software,12,15000,10,162000.0
+ORD-102,2026-08-14,North,AI Analytics,5,40000,5,190000.0
+ORD-103,2026-09-02,South,Data Pipeline,8,25000,15,170000.0
+ORD-104,2026-09-19,West,Cloud Software,20,15000,20,240000.0
+ORD-105,2026-10-03,East,AI Analytics,7,40000,0,280000.0
+ORD-106,2026-10-21,South,AI Analytics,10,40000,12,352000.0
+ORD-107,2026-11-04,North,Data Pipeline,6,25000,5,142500.0
+ORD-108,2026-11-15,West,AI Analytics,4,40000,25,120000.0
